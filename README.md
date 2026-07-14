@@ -1,5 +1,7 @@
 # Git Account Manager
 
+Problem this solves : managing multiple git accounts in a same system.
+
 A small GUI for switching Git identities (e.g. **work** vs **personal**) automatically based on which folder a repo lives in — built for the exact "one laptop, two Git accounts" scenario.
 
 ## How it works
